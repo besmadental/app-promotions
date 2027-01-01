@@ -4,5 +4,5 @@
   "target_package": "com.facilearn.english_conversations",
   "target_url": "https://play.google.com/store/apps/details?id=com.facilearn.english_conversations",
   "hide_if_installed": true,
-  "refresh_interval_hours": 1
+  "refresh_interval_hours": 6
 }
